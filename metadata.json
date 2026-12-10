@@ -1,0 +1,6 @@
+{
+  "name": "32 Pearlz Dental World",
+  "description": "Personalized dental care in Sanat Nagar, Rawalpora, Srinagar where advanced technology meets a gentle, comfortable experience. Led by Dr. Goldie Bali.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
